@@ -1,4 +1,4 @@
-# Federal Supercomputer Data
+# Data File (Excel Spreadsheet)
 [Federal Supercomputers Inventory - Detailed Data.xlsx](https://github.com/user-attachments/files/18141274/Federal.Supercomputers.Inventory.-.Detailed.Data.xlsx)
 
 ## Explanation
